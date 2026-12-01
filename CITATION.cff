@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formal proofs, please cite it as below."
+title: "ym-d4-w1-dobrushin-bianchi-ct-rg: Non-BE W_1-Wasserstein Dobrushin Record on 4D D4, Exact 1/12 RP Dichotomy, Exact Bianchi Stiffness 32/11 & Constructive Balaban Threshold, Combes-Thomas arccosh(2) Saturation, and Equal-Scale b=2 Architectural Theorem"
+authors:
+  - family-names: Eriksson
+    given-names: Lluis
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
